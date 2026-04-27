@@ -1,5 +1,5 @@
 defmodule Genex.Tools.Mutation do
-  use Bitwise
+  import Bitwise
   alias Genex.Types.Chromosome
 
   @moduledoc """
@@ -28,7 +28,7 @@ defmodule Genex.Tools.Mutation do
     genes =
       chromosome.genes
       |> Enum.map(fn x ->
-        1 ^^^ x
+        bxor(1, x)
       end)
 
     %Chromosome{
@@ -60,7 +60,7 @@ defmodule Genex.Tools.Mutation do
       chromosome.genes
       |> Enum.map(fn x ->
         if :rand.uniform() < p do
-          1 ^^^ x
+          bxor(1, x)
         else
           x
         end
