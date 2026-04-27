@@ -10,7 +10,7 @@ defmodule Genex.MixProject do
       name: "Genex",
       app: :genex,
       version: @version,
-      elixir: "~> 1.9",
+      elixir: "~> 1.18",
       elixirc_paths: elixirc_paths(Mix.env()),
       package: package(),
       source_url: @url,
@@ -115,13 +115,13 @@ defmodule Genex.MixProject do
 
   defp deps do
     [
-      {:credo, "~> 1.0.0", only: [:dev, :test], runtime: false},
-      {:ex_doc, "~> 0.21", only: :dev, runtime: false},
-      {:excoveralls, "~> 0.10", only: :test},
-      {:table_rex, "~> 2.0.0"},
-      {:benchee, "~> 1.0"},
-      {:libgraph, "~> 0.13.0"},
-      {:statistics, "~> 0.6.2"}
+      {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
+      {:ex_doc, "~> 0.34", only: :dev, runtime: false},
+      {:excoveralls, "~> 0.18", only: :test},
+      {:table_rex, "~> 4.0"},
+      {:benchee, "~> 1.3"},
+      {:libgraph, "~> 0.16"},
+      {:statistics, "~> 0.6"}
     ]
   end
 

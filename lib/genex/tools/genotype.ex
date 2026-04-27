@@ -28,7 +28,7 @@ defmodule Genex.Tools.Genotype do
     - `values`: Possible values in the permutation.
   """
   def permutation(values) when is_list(values), do: Enum.shuffle(values)
-  def permutation(lo..hi), do: Enum.shuffle(lo..hi)
+  def permutation(lo..hi//_), do: Enum.shuffle(lo..hi)
   def permutation(_), do: raise("Values must be enumerated.")
 
   @doc """
